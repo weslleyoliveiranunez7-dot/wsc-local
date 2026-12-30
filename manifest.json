@@ -1,0 +1,1 @@
+{"name": "Futsal da Região", "short_name": "Futsal", "start_url": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#0d4f45", "theme_color": "#0d4f45", "icons": [{"src": "icone-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icone-512.png", "sizes": "512x512", "type": "image/png"}]}
